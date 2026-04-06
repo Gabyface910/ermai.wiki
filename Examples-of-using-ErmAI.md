@@ -27,3 +27,11 @@ import ermai
 ai = ermai.Lumina(api_key="YOUR_KEY", instruction="You are a helpful AI assistant.")
 print(ai.prompt(input("Ask AI: ")))
 ```
+## Translating languages with ErmAI
+You can translate text from language to language using ErmAI!
+### Example
+```python3
+import ermai
+interpreter = ermai.Translate(api_key="YOUR_KEY")
+interpreter.translate(source="English", target="Spanish", text="Hello, world!")
+# NOTE: You can delete "source" to make AI detect what language it came from.
