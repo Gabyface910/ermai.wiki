@@ -11,6 +11,9 @@ You can skip these extra flags at the end, but if it gives an error message, run
 
 Once you have ErmAI set up, make sure to get a **FREE** API key from [console.groq.com](https://console.groq.com).
 
+## For users who installed a while back
+If you feel like your release might not be up to date, run `ermai.manual()`. Before using a feature, check if it's in the ErmAI manual. If it's not, find out how to [update ErmAI](https://github.com/Gabyface910/ErmAI/wiki/Updating-ErmAI).
+
 ## Using ChatGPSimon
 ChatGPSimon, our personal favorite app, is preprogrammed with the flagship ChatGPSimon personality. Below is a python example.
 Run this script:
