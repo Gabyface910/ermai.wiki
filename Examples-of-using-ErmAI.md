@@ -1,0 +1,31 @@
+ErmAI offers a bunch of services! Our claim to fame is that we make LLMs accessible in **just 3 lines of code**!
+
+## Downloading ErmAI
+Downloading ErmAI is really simple! Run these commands in your terminal:
+```
+git clone https://github.com/Gabyface910/ErmAI
+cd ErmAI
+pip install . --ignore-installed --break-system-packages
+```
+You can skip these extra flags at the end, but if it gives an error message, run the last command again **WITH** the flags.
+
+Once you have ErmAI set up, make sure to get a **FREE** API key from [console.groq.com](https://console.groq.com).
+
+## Using ChatGPSimon
+ChatGPSimon, our personal favorite app, is preprogrammed with the flagship ChatGPSimon personality. Below is a python example.
+Run this script:
+```python3
+import ermai
+ai = ermai.ChatGPSimon(api_key="YOUR_KEY")
+print(ai.prompt(input("Ask ChatGPSimon: ")))
+```
+
+## Using Lumina
+Lumina is a more general-purpose AI. You can make a custom Lumina client by running this script:
+```python3
+import ermai
+ai = ermai.Lumina(api_key="YOUR_KEY", instruction="You are a helpful AI assistant.")
+print(ai.prompt(input("Ask AI: ")))
+```
+
+***NOTE:*** ErmAI is not responsible for anything bad caused by our products.
