@@ -27,5 +27,3 @@ import ermai
 ai = ermai.Lumina(api_key="YOUR_KEY", instruction="You are a helpful AI assistant.")
 print(ai.prompt(input("Ask AI: ")))
 ```
-
-***NOTE:*** ErmAI is not responsible for anything bad caused by our products.
