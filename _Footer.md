@@ -1,0 +1,1 @@
+***NOTE:*** ErmAI is not responsible for anything bad caused by our products.
