@@ -4,4 +4,4 @@ If you haven't installed it yet, here's how! It's a really easy setup process (u
 ```
 pip install git+https://github.com/Gabyface910/ermai
 ```
-Now enjoy your experience! Before you get started, read [how to use ErmAI](github.com/Gabyface910/ermai/wiki/Examples-of-Using-ErmAI)
+Now enjoy your experience! Before you get started, read [how to use ErmAI](https://github.com/Gabyface910/ermai/wiki/Examples-of-Using-ErmAI)
