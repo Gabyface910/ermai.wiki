@@ -32,7 +32,7 @@ print(ai.prompt(input("Ask AI: ")))
 ```
 ## Translating languages with ErmAI
 You can translate text from language to language using ErmAI!
-**Example**
+\n**Example**
 ```python3
 import ermai
 interpreter = ermai.Translate(api_key="YOUR_KEY")
