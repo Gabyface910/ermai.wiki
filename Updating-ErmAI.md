@@ -1,6 +1,6 @@
 If ErmAI releases a new feature and your version is not up to date, here's how to update it!
 
-If you haven't gotten ErmAI yet, skip to [step 2](https://github.com/Gabyface910/ErmAI/wiki/Updating-ErmAI).
+If you haven't gotten ErmAI yet, skip to [step 2](https://github.com/Gabyface910/ErmAI/wiki/Updating-ErmAI#step-2).
 ## Step 1
 First, run this:
 ```
