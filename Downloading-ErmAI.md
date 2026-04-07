@@ -1,0 +1,7 @@
+If you haven't installed it yet, here's how! It's a really easy setup process (unlike version 2.0.4) that lets you get ErmAI in **ONE SIMPLE COMMAND!**
+
+### THE ONE SIMPLE COMMAND TO INSTALL ERMAI
+```
+pip install git+https://github.com/Gabyface910/ermai
+```
+Now enjoy your experience! Before you get started, read [how to use ErmAI](github.com/Gabyface910/ermai/wiki/Examples-of-Using-ErmAI)
