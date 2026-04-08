@@ -2,6 +2,6 @@ If you haven't installed it yet, here's how! It's a really easy setup process (u
 
 ### THE ONE SIMPLE COMMAND TO INSTALL ERMAI
 ```
-pip install git+https://github.com/Gabyface910/ermai
+pip install git+https://github.com/Gabyface910/ErmAI
 ```
 Now enjoy your experience! Before you get started, read [how to use ErmAI](https://github.com/Gabyface910/ermai/wiki/Examples-of-Using-ErmAI)
