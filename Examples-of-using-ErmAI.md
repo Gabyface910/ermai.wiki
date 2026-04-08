@@ -4,7 +4,7 @@ ErmAI offers a bunch of services! Our claim to fame is that we make LLMs accessi
 Downloading ErmAI is really simple! Run this command in your terminal:
 
 ```
-pip install git+https://github.com/Gabyface910/ermai --ignore-installed --break-system-packages
+pip install git+https://github.com/Gabyface910/ErmAI
 ```
 You can skip these extra flags at the end, but if it gives an error message, run the last command again **WITH** the flags.
 
