@@ -6,7 +6,7 @@ First, run this:
 ```
 pip uninstall ermai
 ```
-Don't worry about that `--break-system-packages`, it won't do anything harmful!
+
 ## Step 2
 Run this to get ErmAI back online:
 ```
