@@ -43,3 +43,6 @@ import ermai
 interpreter = ermai.Translate(api_key="YOUR_KEY")
 interpreter.translate(source="English", target="Spanish", text="Hello, world!")
 # NOTE: You can delete "source" to make AI detect what language it came from.
+```
+## ErmAI Billy
+Billy is a coding agent developed by ErmAI. Learn how to use Billy [here](Using-Billy).
