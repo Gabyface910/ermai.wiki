@@ -1,9 +1,9 @@
 <div align="center">
   
-  ## Billy is ErmAI's newest AI! Powered by Google Gemma, it delivers high-speed coding right to your doorstep.
+  **Billy is ErmAI's newest AI! Powered by Google Gemma, it delivers high-speed coding right to your doorstep.**
 
 
-  [![Billy Logo](https://github.com/Gabyface910/ErmAI/blob/main/backdrop2.png?raw=true)](https://github.com/Gabyface910/ErmAI)
+  [![Billy Logo](https://github.com/Gabyface910/ErmAI/blob/main/Billy.png?raw=true)](https://github.com/Gabyface910/ErmAI)
 </div>
 
 ## How to get Billy
