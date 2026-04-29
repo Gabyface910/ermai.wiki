@@ -4,7 +4,7 @@ If you haven't installed it yet, here's how! It's a really easy setup process (u
 ```
 pip install git+https://github.com/Gabyface910/ErmAI
 ```
-## That one is OLD.
+## That one is __*OLD*__. Here's the new and improved version!
 Let's spice things up! The BRAND-NEW, ULTRA way to get ErmAI!
 ```
 pip install ermai
