@@ -7,7 +7,7 @@
 </div>
 
 ## How to get Billy
-Billy is included with ErmAI installations 2.2.0 and newer.
+Billy is included with ErmAI installations 2.2.5 and newer.
 If you have an old version of ErmAI, run this:
 ```
 pip install --upgrade ermai
