@@ -4,7 +4,7 @@ ErmAI offers a bunch of services! Our claim to fame is that we make LLMs accessi
 Downloading ErmAI is really simple! Run this command in your terminal:
 
 ```
-pip install git+https://github.com/Gabyface910/ErmAI
+pip install ermai
 ```
 
 Once you have ErmAI set up, make sure to get a **FREE** API key from [console.groq.com](https://console.groq.com).
