@@ -1,16 +1,14 @@
 If ErmAI releases a new feature and your version is not up to date, here's how to update it!
-
-If you haven't gotten ErmAI yet, skip to [step 2](Updating-ErmAI#step-2).
-## Step 1
-First, run this:
+# Step 1
+ErmAI was recently uploaded to PyPI, so updating is simple.
+```
+pip install --upgrade ermai
+```
+If it doesn't update, run this.
 ```
 pip uninstall ermai
+pip install ermai
 ```
-
+That should work.
 ## Step 2
-Run this to get ErmAI back online:
-```
-pip install git+https://github.com/Gabyface910/ErmAI
-```
-## Step 3
-Enjoy the new ErmAI experience! :)
+Enjoy the new ErmAI experience! :grinning: 
