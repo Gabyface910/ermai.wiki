@@ -9,6 +9,7 @@ If it doesn't update, run this.
 pip uninstall ermai
 pip install ermai
 ```
+If it throws you an `error: externally-managed-environment`, check [this page](Downloading-ErmAI#info-for-linux-users) out.
 That should work.
 ## Step 2
 Enjoy the new ErmAI experience! :grinning: 
